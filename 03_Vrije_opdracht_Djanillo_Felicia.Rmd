@@ -1,0 +1,35 @@
+---
+title: "Vrije_opdracht_Djanillo_Felicia"
+output: html_document
+---
+
+Het kiezen van een nieuwe Data Science for Biology skill die je wilt leren. Deze skill is afhankelijk van je toekomstplan (bijvoorbeeld wat je gaat/wilt doen in je stage of in je droombaan) en moet ook vanuit dit toekomstplan onderbouwd worden. De onderbouwing voor je keuze is onderdeel van de beoordeling.
+
+Omdat ik veel bezig zal zijn met data afkomstig uit machines die high through put zijn en dus veel monster verwerken, is het voor mij handig als ik de skills heb om met de data te kunnen werken die hieruit komt.
+
+Ik ben om deze reden van plan om te leren hoe ik data van een microarry moet verwerken.
+
+Het maken van een planning. Hoe ga je de nieuwe skill leren? Wat is daarvoor nodig? En hoe ga je aan ons laten zien dat je de skill geleerd hebt? Hoeveel tijd ga je voor de verschillende stappen (leren, toepassen en uitwerken) reserveren en wanneer ga je planning uitvoeren? Ook deze planning wordt beoordeeld.
+
+Ik heb van mijn mentor Robert-Jan een dataset gekregen waarmee ik aan het eind kan laten zien dat ik hiermee kan werken. Ik ben van plan om een aantal online tutorials te volgen samen met een PDF stappen plan om uiteindelijk een conclusie te kunnen trekken over de data set van Robert-Jan.
+
+Mijn tijd verdeling bestaat uit
+
+-   5 uur: Leren
+
+-   9 uur: Toepassen op voorbeeld
+
+-   11 uur: Toepassen op werkelijke dataset
+
+-   7 uur: uitwerken van het resultaat
+
+| Datum      | Tijd besteed |
+|------------|--------------|
+| 21-11-2025 | 5            |
+| 28-11-2025 | 6            |
+| 05-12-2025 | 5            |
+| 12-12-2025 | 5            |
+| 13-12-2025 | 2            |
+| 19-12-2025 | 5            |
+|            |              |
+|            |              |

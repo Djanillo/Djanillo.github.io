@@ -1,0 +1,10 @@
+---
+title: "Toekomstplan_Djanillo_Felicia"
+output: html_document
+---
+
+Over twee jaar zou ik graag bij een bedrijf werken wat zich bezig houd met grote hoeveelheden monsters of routine testen. Specifiek de automatisering en het processen van de data die vrij komt bij deze testen. Dit is omdat ik het fijn vind om mij bezig te houden met een bepaalde werk structuur maar tegelijk ook graag verast wordt door nieuwe data.
+
+Ik ben al bekend met een aantal labrobots en het omzetten van handwerk naar iets wat geautomatiseerd word. Om hier goed mee te kunnen werken is het bekend raken met programmeer taal zeer gewenst. Ook voor de grote hoeveelheid data die hierbij vrij komt is het handig om kennis te hebben van programmeer taal.
+
+Ik ben nog bezig met met het opdoen van kennis op het gebied van data verwerking en programeer talen in de vorm van R en python

@@ -1,0 +1,33 @@
+---
+title: "Portfolio_Djanillo_Felicia"
+output: html_document
+---
+
+Djanillo Felicia
+
+Contact informatie
+
+|                 |                              |
+|-----------------|------------------------------|
+| Woonplaats      | Amersfoort                   |
+| E-mail          | djanillofelicia\@outlook.com |
+| Telefoonnummer  | 0622188662                   |
+| Afkomst         | Nederlands                   |
+| Beschikbaarheid | Direct fulltime beschikbaar  |
+
+Vaardigheden en opleidingen
+
+-   Bachelor in life sciences
+
+-   Minor in biological data science
+
+-   Spreekt: Nederlands, Engels, Spaans
+
+Eerdere ervaringen
+
+| Bedrijf            | Werk                              | Periode             |
+|-------------------|---------------------------------|--------------------|
+| Albert heijn       | Vakkenvuller                      | 03-2018 tot 09-2021 |
+| Saltro Unilabs     | Labmedewerker                     | 03-2024 tot 09-2024 |
+| Hogeschool Utrecht | Assistent innovatief robotischlab | 12-2024 tot 06-2025 |
+| Hogeschool Utrecht | Labassistent                      | 09-2024 tot 01-2025 |
